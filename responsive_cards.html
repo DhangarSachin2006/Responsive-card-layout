@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Card Gallery</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link the custom CSS for additional effects -->
+    <link rel="stylesheet" href="cards_tailwind.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 min-h-screen p-8 font-sans">
+
+    <div class="max-w-7xl mx-auto">
+        <h1 class="text-4xl font-extrabold text-gray-800 mb-10 text-center">Our Services</h1>
+        
+        <!-- Grid Container: 1 column on mobile, 3 columns on large screens -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Card 1: Web Design -->
+            <div class="card-item bg-white p-6 shadow-xl rounded-xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+                <div class="flex items-center justify-center w-12 h-12 bg-indigo-500 rounded-full text-white mb-4">
+                    <!-- Icon for Web Design -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1v-3.25m-7.25-2.5h10.5m-5.25 0V7m-4.75 5H18"></path></svg>
+                </div>
+                <h2 class="text-2xl font-semibold text-gray-900 mb-3">Web Design</h2>
+                <p class="text-gray-600">Creating stunning, user-friendly, and fully responsive website interfaces tailored to your brand identity.</p>
+                <a href="#" class="mt-4 inline-block text-indigo-600 hover:text-indigo-800 font-medium">Learn More &rarr;</a>
+            </div>
+
+            <!-- Card 2: Development -->
+            <div class="card-item bg-white p-6 shadow-xl rounded-xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+                <div class="flex items-center justify-center w-12 h-12 bg-green-500 rounded-full text-white mb-4">
+                    <!-- Icon for Development -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                </div>
+                <h2 class="text-2xl font-semibold text-gray-900 mb-3">Full-Stack Development</h2>
+                <p class="text-gray-600">Robust backend logic and dynamic frontend features built with modern technologies like React, Node, and Firestore.</p>
+                <a href="#" class="mt-4 inline-block text-green-600 hover:text-green-800 font-medium">Get Started &rarr;</a>
+            </div>
+
+            <!-- Card 3: SEO & Marketing -->
+            <div class="card-item bg-white p-6 shadow-xl rounded-xl transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+                <div class="flex items-center justify-center w-12 h-12 bg-yellow-500 rounded-full text-white mb-4">
+                    <!-- Icon for Marketing -->
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                </div>
+                <h2 class="text-2xl font-semibold text-gray-900 mb-3">SEO & Marketing</h2>
+                <p class="text-gray-600">Improving your visibility in search engines and driving targeted traffic to maximize your business growth.</p>
+                <a href="#" class="mt-4 inline-block text-yellow-600 hover:text-yellow-800 font-medium">See Plans &rarr;</a>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
